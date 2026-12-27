@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="meal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+    <div class="left">
+        <img id="mealImage" src="images2\imgi_2_photo-1529692236671-f1f6cf9683ba.jpeg" alt="Meal">
+
+        <div class="meal-info">
+            <div class="box">
+                <i class="fa-regular fa-clock"></i>
+                <p>Prep Time</p>
+                <h3 id="prepTime">15 min</h3>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-fire"></i>
+                <p>Cook Time</p>
+                <h3 id="cookTime">240 min</h3>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-users"></i>
+                <p>Servings</p>
+                <h3 id="servings">4 people</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+
+        <h1 id="mealName">BBQ Pulled Pork</h1>
+        <p id="mealDescription" class="description">
+            Slow-cooked tender pork in smoky barbecue sauce
+        </p>
+
+        <!-- Alert -->
+        <div class="alert">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>
+                <h4>Extended Preparation Time</h4>
+                <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+            </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs">
+            <button class="tab active" type="button">
+                <i class="fa-solid fa-list"></i> Ingredients
+            </button>
+            <button class="tab" type="button">
+                <i class="fa-solid fa-book-open"></i> Instructions
+            </button>
+            <button class="tab" type="button">
+                <i class="fa-solid fa-chart-pie"></i> Nutrition
+            </button>
+            <button class="tab" type="button">
+                <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+            </button>
+        </div>
+
+        <!-- Tab Contents -->
+        <div class="tab-contents">
+            <div class="content active" id="ingredients"></div>
+            <div class="content" id="instructions"></div>
+            <div class="content" id="nutrition"></div>
+            <div class="content" id="tips"></div>
+        </div>
+
+        <!-- Random Button -->
+        <button id="randomBtn" type="button" class="random-btn">
+            🍽️ Random Meal
+        </button>
+
+    </div>
+
+</div>
+
+<script src="meal.js"></script>
+</body>
+</html>
